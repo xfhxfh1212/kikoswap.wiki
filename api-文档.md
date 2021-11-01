@@ -1,5 +1,15 @@
 # meta info
 
+- Request description: Acquire market detail information
+
+- Request type: GET
+
+- Signature required: No
+
+- Request Url:https://kikoswap.com/v1/swap/api/meta
+
+- Example:
+
 ```
 # Request
 GET https://kikoswap.com/v1/swap/api/meta
